@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soft & Trash | Vestimos obsesiones</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="strip" aria-hidden="true"><span>Vestimos obsesiones * Rosario, Argentina * Vestimos obsesiones * Rosario, Argentina * Vestimos obsesiones * Rosario, Argentina</span></div>
+
+<div class="bar">
+  <a class="name" href="#">Soft & Trash</a>
+  <nav>
+    <a href="#tienda">Remeras</a>
+    <a class="navhl" href="#propio">Tu propio diseño</a>
+    <a href="#nosotros">Quiénes somos</a>
+    <button class="btn" id="open-cart">Pedido (<span id="count">0</span>)</button>
+  </nav>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="front">
+      <img class="logo" src="fotos/logo.jpg" alt="Logo de Soft & Trash: estallido turquesa con letras a pincel">
+      <h1>Vestimos obsesiones</h1>
+      <p>Remeras para fans y recitales, hechas a pedido.</p>
+      <a class="btn big" href="#tienda">Ver la colección</a>
+    </div>
+  </section>
+  <section class="catband"><img src="fotos/gato-arriba.png" alt="Ilustración de un gato negro gritando, en rosa y amarillo"></section>
+
+  <section class="shop" id="tienda">
+    <h2>Las remeras</h2>
+    <p class="lead">Elegí tu modelo. Se hacen a pedido, en remera negra o blanca.</p>
+    <div class="tiles" id="tiles"></div>
+  </section>
+
+  <section class="shop pedir" id="como-pedir">
+    <h2>Cómo pedir</h2>
+    <ol class="steps">
+      <li><span class="num">1</span><p>Armá tu pedido acá y mandanos un DM (o un WhatsApp) con el modelo, talle y color (blanco o negro).</p></li>
+      <li><span class="num">2</span><p>Recibimos la seña y confirmamos el pedido.</p></li>
+      <li><span class="num">3</span><p>Coordinamos la entrega.</p></li>
+    </ol>
+    <p class="tape">TALLES: S al 3XL</p>
+    <details class="envd"><summary>Envíos</summary><div class="env">
+      <article><h4>Estamos en Rosario</h4><p>Cuando la remera esté lista te escribimos para coordinar y te compartimos la información para que puedas seguir tu pedido.</p></article>
+      <article><h4>Si sos de otra ciudad</h4><p>Hacemos envíos a todo el país a través de Correo Argentino. Costos de envío a cargo del comprador.</p></article>
+    </div></details>
+  </section>
+
+  <section class="shop" id="pedido">
+    <h2>Tu pedido</h2>
+    <div class="grid"><article class="card"><div class="in">
+      <div id="pv"></div>
+      <button class="zoombtn" id="pvzoom" type="button">Ver la estampa de cerca</button>
+      <h3 id="pvname">Modelo 1</h3>
+      <div class="price">$35.000</div>
+      <p class="dtf"><span class="dtf-tag">Nuestras remeras</span> Imprimimos en DTF con trama de semitonos, o sea puntitos, como los de esta página. La estampa no queda dura y la remera respira mejor.</p>
+      <div class="opts">
+        <label>Modelo <select id="model"></select></label>
+        <label>Color <select id="color"><option>negra</option><option>blanca</option></select></label>
+        <label>Talle <select id="size"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>3XL</option></select></label>
+      </div>
+      <div class="buy"><button class="btn" data-add="1">Agregar al pedido</button></div>
+      <p class="note">Hechas a pedido.</p>
+    </div></article></div>
+  </section>
+
+  <section class="shop propio" id="propio">
+    <details id="propio-d" class="band">
+      <summary><span class="bt">¿Tenés tu propio diseño?</span><span class="bs">Mandanos tu estampa y la hacemos.</span><span class="bo"></span></summary>
+      <div class="grid"><article class="card"><div class="in">
+      <p class="tags">Elegí el color de la remera y el talle, y mandanos tu estampa por WhatsApp. Te confirmamos precio y fecha de entrega.</p>
+      <div class="opts">
+        <label>Color <select id="c-color"><option>negra</option><option>blanca</option><option>otro</option></select></label>
+        <label>Talle <select id="c-size"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>3XL</option></select></label>
+      </div>
+      <label class="fld">Aclaraciones (opcional)<textarea id="c-note" rows="3" placeholder="Por ejemplo: tamaño de la estampa, si va adelante o atrás"></textarea></label>
+      <a class="btn big" id="c-send" href="#" target="_blank" rel="noopener" style="text-align:center">Enviar por WhatsApp</a>
+      <p class="note">Cuando se abra WhatsApp, adjuntá la imagen de tu estampa en el chat. Ideal en PNG con fondo transparente y buena calidad.</p>
+    </div></article></div>
+    </details>
+  </section>
+
+  <section class="about" id="nosotros">
+    <div>
+      <h2>Quiénes somos</h2>
+      <div class="sheet">
+        <p class="big">Somos Soft & Trash.</p>
+        <p>Un proyecto independiente de la ciudad de Rosario que nace del interés por el diseño y la cultura. Creamos prendas a partir de referencias musicales, artísticas y culturales, reinterpretando imágenes y símbolos.</p>
+        <p>Creemos que lo que vestimos dice algo de nosotros, que puede despertar un recuerdo, comenzar una conversación y acercarnos a alguien con quien compartamos una sensibilidad.</p>
+        <p>Nuestros diseños encuentran su lugar en quienes los llevan. <span class="last">Confiamos en que quizás también sirvan para reconocerse entre desconocidos.</span></p>
+      </div>
+    </div>
+  </section>
+  <section class="endband"><img src="fotos/gatos-abajo.jpg" alt="Dos gatos durmiendo abrazados, en rosa y azul sobre negro"></section>
+</main>
+
+<footer>
+  <p>Soft & Trash. Vestimos obsesiones. Rosario, Argentina</p>
+  <p><a href="https://wa.me/5493415975409" id="wa-foot">WhatsApp</a> <a href="https://www.instagram.com/softandtrash/" target="_blank" rel="noopener">@softandtrash</a></p>
+</footer>
+
+<div id="zoom" hidden role="dialog" aria-modal="true" aria-label="Estampa de cerca">
+  <div class="zbar"><span id="zname"></span><button class="btn" id="zclose" type="button">Cerrar</button></div>
+  <div class="zbox" id="zbox"><img id="zimg" alt="Estampa de la remera, en detalle"></div>
+  <p class="zhint">Tocá la imagen para acercar o alejar.</p>
+</div>
+<div id="veil"></div>
+<aside id="drawer" aria-label="Tu pedido">
+  <div class="head"><h2>Tu pedido</h2><button class="btn" id="close-cart">Cerrar</button></div>
+  <div id="items"></div>
+  <div class="total"><span>Total</span><span id="total">$0</span></div>
+  <a class="btn big" id="send" href="#" style="text-align:center">Enviar por WhatsApp</a>
+  <a class="btn big" id="ig" href="https://ig.me/m/softandtrash" target="_blank" rel="noopener" style="text-align:center;margin-top:.8rem">Copiar pedido y abrir Instagram</a>
+</aside>
+
+<script src="remeras.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
