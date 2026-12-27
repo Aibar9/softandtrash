@@ -264,3 +264,16 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:30;opa
 /* El nombre crece o se achica según el ancho de la tarjeta */
 .tile{container-type:inline-size}
 .tn{font-size:clamp(.85rem,12cqi,1.3rem)}
+
+/* v31: portada de puntitos, logo recortado, tarjetas limpias y lema final */
+body{font-family:"Karla",sans-serif}
+.hero{background:#000 radial-gradient(circle,#ff2e93 25%,transparent 27%) 0 0/11px 11px;color:#fff}
+.hero::before,.hero::after{display:none}
+.hero .logo{-webkit-mask-image:none;mask-image:none;width:min(88vw,480px);filter:drop-shadow(0 0 3px #000) drop-shadow(7px 7px 0 #000)}
+.front h1,.front h1+p{background:#000;width:fit-content;max-width:100%;margin-inline:auto;padding:0 .6rem}
+.hero h1{color:#fff;text-shadow:3px 3px 0 #ff2e93}
+.tile{padding:0;overflow:hidden;background:#fff8e6;color:#151314;border-color:#151314}
+.tile[aria-pressed="true"]{background:var(--yellow)}
+.tn{padding:.5rem .6rem;font-size:1.05rem}
+.lema{position:relative;margin:1.8rem 0 0;color:#151314;font-family:var(--mark);font-size:clamp(1.9rem,8vw,3.2rem);line-height:1.15}
+.lema b{display:block;font-weight:400;font-family:"Shrikhand",cursive;font-size:1.08em;color:#f0579a;text-shadow:2px 2px 0 #151314,-1px -1px 0 #151314,1px -1px 0 #151314,-1px 1px 0 #151314}
