@@ -250,3 +250,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:30;opa
 .pedir{padding-bottom:1rem}
 .pedir + .shop{padding-top:1.5rem}
 .propio{padding-top:1rem}
+
+/* Envíos siempre a la vista */
+.envd{flex:1 1 100%}
+.envd .env{display:block;margin:0}
+.env p+p{margin-top:.6rem}
