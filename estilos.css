@@ -255,3 +255,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:30;opa
 .envd{flex:1 1 100%}
 .envd .env{display:block;margin:0}
 .env p+p{margin-top:.6rem}
+
+/* Nombres largos: letra un poco más chica y lugar fijo para dos renglones */
+.tilewrap{min-width:0}
+.tile{flex:1}
+.tn{font-size:1rem;line-height:1.3;min-height:2.6em;overflow-wrap:anywhere}
