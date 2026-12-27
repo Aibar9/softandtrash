@@ -43,27 +43,17 @@
     <div class="tiles" id="tiles"></div>
   </section>
 
-  <section class="shop pedir" id="como-pedir">
-    <h2>Cómo pedir</h2>
-    <ol class="steps">
-      <li><span class="num">1</span><p>Armá tu pedido acá y mandanos un DM (o un WhatsApp) con el modelo, talle y color (blanco o negro).</p></li>
-      <li><span class="num">2</span><p>Recibimos la seña y confirmamos el pedido.</p></li>
-      <li><span class="num">3</span><p>Coordinamos la entrega.</p></li>
-    </ol>
-    <p class="tape">TALLES: S al 3XL</p>
-    <details class="envd"><summary>Envíos</summary><div class="env">
-      <article><h4>Estamos en Rosario</h4><p>Cuando la remera esté lista te escribimos para coordinar y te compartimos la información para que puedas seguir tu pedido.</p></article>
-      <article><h4>Si sos de otra ciudad</h4><p>Hacemos envíos a todo el país a través de Correo Argentino. Costos de envío a cargo del comprador.</p></article>
-    </div></details>
-  </section>
-
   <section class="shop" id="pedido">
     <h2>Tu pedido</h2>
     <div class="grid"><article class="card"><div class="in">
-      <div id="pv"></div>
-      <button class="zoombtn" id="pvzoom" type="button">Ver la estampa de cerca</button>
-      <h3 id="pvname">Modelo 1</h3>
-      <div class="price">$35.000</div>
+      <div class="pvrow">
+        <div id="pv"></div>
+        <div class="pvinfo">
+          <h3 id="pvname">Modelo 1</h3>
+          <div class="price">$35.000</div>
+          <button class="zoombtn" id="pvzoom" type="button">Ver la estampa de cerca</button>
+        </div>
+      </div>
       <p class="dtf"><span class="dtf-tag">Nuestras remeras</span> Imprimimos en DTF con trama de semitonos, o sea puntitos, como los de esta página. La estampa no queda dura y la remera respira mejor.</p>
       <div class="opts">
         <label>Modelo <select id="model"></select></label>
@@ -71,8 +61,23 @@
         <label>Talle <select id="size"><option>S</option><option>M</option><option>L</option><option>XL</option><option>XXL</option><option>3XL</option></select></label>
       </div>
       <div class="buy"><button class="btn" data-add="1">Agregar al pedido</button></div>
-      <p class="note">Hechas a pedido.</p>
     </div></article></div>
+  </section>
+
+  <section class="shop pedir" id="como-pedir">
+    <h2>Cómo pedir</h2>
+    <ol class="steps">
+      <li><span class="num" aria-hidden="true">1</span><p>Armá tu pedido arriba y mandanos un DM (o un WhatsApp) con el modelo, talle y color (blanco o negro).</p></li>
+      <li><span class="num" aria-hidden="true">2</span><p>Recibimos la seña y confirmamos el pedido.</p></li>
+      <li><span class="num" aria-hidden="true">3</span><p>Coordinamos la entrega.</p></li>
+    </ol>
+    <div class="pedir-row">
+    <p class="tape">TALLES: S al 3XL</p>
+    <details class="envd"><summary>Envíos</summary><div class="env">
+      <article><h4>Estamos en Rosario</h4><p>Cuando la remera esté lista te escribimos para coordinar y te compartimos la información para que puedas seguir tu pedido.</p></article>
+      <article><h4>Si sos de otra ciudad</h4><p>Hacemos envíos a todo el país a través de Correo Argentino. Costos de envío a cargo del comprador.</p></article>
+    </div></details>
+    </div>
   </section>
 
   <section class="shop propio" id="propio">

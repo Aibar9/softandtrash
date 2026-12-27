@@ -223,3 +223,30 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:30;opa
 
 /* v29: dentro de la franja amarilla, la tarjeta usa los colores del tema (en modo oscuro el texto no se leía) */
 .band .card .in{color:var(--ink)}
+
+/* v30: orden pedido -> cómo pedir, bloques más compactos y legibles */
+.tiles{gap:1.2rem}
+.tilewrap{position:relative}
+.tilewrap .zoombtn{position:absolute;top:.95rem;right:.95rem;width:2.6rem;height:2.6rem;padding:0;display:grid;place-items:center;background:var(--yellow);color:#151314;border:3px solid #151314}
+.pvrow{display:flex;gap:1rem;align-items:flex-start}
+.pvrow #pv{flex:0 0 42%;max-width:none;margin:0}
+.pvinfo{flex:1;min-width:0;display:flex;flex-direction:column;gap:.6rem}
+.pvinfo h3{margin:0}
+.pvinfo .zoombtn{font-size:.9rem;text-align:left}
+.dtf{border:0;padding:0;font-size:.9rem;line-height:1.45;margin:.2rem 0 .4rem}
+.opts{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}
+.band .opts{grid-template-columns:repeat(2,1fr)}
+.opts label{flex-direction:column;align-items:stretch;gap:.25rem;font-size:.9rem;font-weight:700}
+.opts select{width:100%;padding:.45rem .3rem;font-size:1rem}
+.card .tags,.note{opacity:1}
+.steps{display:block;max-width:40rem;background:var(--paper);color:var(--ink);border:3px solid var(--ink);box-shadow:5px 5px 0 var(--ink);padding:.2rem 1rem;margin-bottom:1.1rem}
+.steps li{align-items:center;gap:.9rem;background:none;border:0;box-shadow:none;padding:.6rem 0;font-size:1rem}
+.steps li + li{border-top:2px dotted var(--ink)}
+.pedir-row{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.4rem}
+.pedir-row .tape{margin:.2rem 0}
+.envd{flex:1 1 auto}
+.envd[open]{flex-basis:100%}
+.shop{padding-block:2.4rem}
+.pedir{padding-bottom:1rem}
+.pedir + .shop{padding-top:1.5rem}
+.propio{padding-top:1rem}

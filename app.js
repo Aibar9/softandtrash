@@ -61,7 +61,7 @@ function pic(d){return d.img ? '<img src="'+d.img+'" alt="Modelo '+d.n+'">' : '<
 
 function renderTiles(){
   document.getElementById("tiles").innerHTML = DESIGNS.map(function(d){
-    return '<div class="tilewrap"><button class="tile" data-pick="'+d.n+'" aria-pressed="false">'+pic(d)+'<span class="tn">Modelo '+d.n+'</span></button><button class="zoombtn" data-zoom="'+d.n+'">Ver de cerca</button></div>';
+    return '<div class="tilewrap"><button class="tile" data-pick="'+d.n+'" aria-pressed="false">'+pic(d)+'<span class="tn">Modelo '+d.n+'</span></button><button class="zoombtn" data-zoom="'+d.n+'" aria-label="Ver de cerca el modelo '+d.n+'" title="Ver de cerca"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10" cy="10" r="6" fill="none" stroke="currentColor" stroke-width="3"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="3.5"/></svg></button></div>';
   }).join("");
   document.getElementById("model").innerHTML = DESIGNS.map(function(d){return '<option>'+d.n+'</option>';}).join("");
 }
