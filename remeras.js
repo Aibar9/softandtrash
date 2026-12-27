@@ -7,7 +7,7 @@
 //      {n:"14", nombre:"", img:"fotos/modelo-14.jpg"}
 // La grilla, el selector del pedido y el zoom se arman solos con esta lista.
 var DESIGNS = [
-  {n:"1", nombre:"", img:"fotos/modelo-1.jpg", zoom:"fotos/modelo-1-zoom.jpg"},
+  {n:"1", nombre:"plastic beach", img:"fotos/modelo-1.jpg", zoom:"fotos/modelo-1-zoom.jpg"},
   {n:"2", nombre:"", img:"fotos/modelo-2.jpg", zoom:"fotos/modelo-2-zoom.jpg"},
   {n:"3", nombre:"", img:"fotos/modelo-3.jpg", zoom:"fotos/modelo-3-zoom.jpg"},
   {n:"4", nombre:"", img:"fotos/modelo-4.jpg", zoom:"fotos/modelo-4-zoom.jpg"},
