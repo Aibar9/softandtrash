@@ -274,6 +274,6 @@ body{font-family:"Karla",sans-serif}
 .hero h1{color:#fff;text-shadow:3px 3px 0 #ff2e93}
 .tile{padding:0;overflow:hidden;background:#fff8e6;color:#151314;border-color:#151314}
 .tile[aria-pressed="true"]{background:var(--yellow)}
-.tn{padding:.5rem .6rem;font-size:1.05rem}
+.tn{padding:.5rem .6rem;font-size:clamp(.8rem,9.5cqi,1.2rem);min-height:0;white-space:nowrap}
 .lema{position:relative;margin:1.8rem 0 0;color:#151314;font-family:var(--mark);font-size:clamp(1.9rem,8vw,3.2rem);line-height:1.15}
 .lema b{display:block;font-weight:400;font-family:"Shrikhand",cursive;font-size:1.08em;color:#f0579a;text-shadow:2px 2px 0 #151314,-1px -1px 0 #151314,1px -1px 0 #151314,-1px 1px 0 #151314}
